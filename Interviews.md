@@ -30,7 +30,6 @@
   * Need a balance between reusable “meetup in a box” / templates to make things easy for organizers versus allowing for genuine, authentic local community customization
   * FYI some best practices: https://www.slideshare.net/DanielKrook/findingandorganizingagreatcloudfoundryusergroup
   * templates versus customized meetups.  
-> Also:
-* the calendar (obviously)
+* the calendar
   * trends based on the calendar topics (that might be harder to do)
 
