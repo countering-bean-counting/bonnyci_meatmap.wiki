@@ -3,5 +3,7 @@
 * Using meetups to rank tech industry growth/potential (via @AaronSchneider1) - https://blog.rjmetrics.com/2014/04/23/whos-meeting-up-a-ranking-of-top-startup-cities/
 * Meetups as a sample of city demographics (via @brycemartinez009) - https://priceonomics.com/what-meetups-tell-us-about-america/ 
 * Tech hubs developing around an established local industry (via @brycemartinez009) - https://www.marketplace.org/2017/05/24/tech/next-big-tech-hub/steve-case-rise-rest-technology-focus 
+* "The 2004 US Presidential campaign: Impact of hybrid offline and online ‘meetup’ communities" -
+ https://link.springer.com/content/pdf/10.1057%2Fpalgrave.dddmp.4340552.pdf
 
  
