@@ -7,3 +7,4 @@
  https://link.springer.com/content/pdf/10.1057%2Fpalgrave.dddmp.4340552.pdf
 * Does the Internet Increase, Decrease, or Supplement Social Capital?
  - http://journals.sagepub.com/doi/abs/10.1177/00027640121957286
+* Google Scholar search for Meetup.com: https://scholar.google.com/scholar?hl=en&q=meetup.com&btnG=&as_sdt=1%2C38
