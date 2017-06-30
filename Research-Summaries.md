@@ -5,5 +5,5 @@
 * Tech hubs developing around an established local industry (via @brycemartinez009) - https://www.marketplace.org/2017/05/24/tech/next-big-tech-hub/steve-case-rise-rest-technology-focus 
 * "The 2004 US Presidential campaign: Impact of hybrid offline and online ‘meetup’ communities" -
  https://link.springer.com/content/pdf/10.1057%2Fpalgrave.dddmp.4340552.pdf
-
- 
+* Does the Internet Increase, Decrease, or Supplement Social Capital?
+ - http://journals.sagepub.com/doi/abs/10.1177/00027640121957286
